@@ -1,13 +1,13 @@
 name: first
-# on tells when the workflo should run
+
+# on tells when the workflow should run
 on:
-  workflow_dispatch: 
-    
-# job tells what the workflow should do
+  workflow_dispatch:
+
+# jobs tells what the workflow should do
 jobs:
-  say-hello: 
-    runs-on: ubantu-latest
+  say-hello:
+    runs-on: ubuntu-latest
     steps:
-    - name: hello
-      run: echo "hello freinds"
-      
+      - name: hello
+        run: echo "hello friends"
