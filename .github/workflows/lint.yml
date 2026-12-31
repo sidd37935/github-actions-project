@@ -12,3 +12,6 @@ jobs:
       # Automatically clones the current branch into the runner
       - name: checkout/clone the code
         uses: actions/checkout@v4
+      - name: install linter
+        run: pip install ruff
+        
