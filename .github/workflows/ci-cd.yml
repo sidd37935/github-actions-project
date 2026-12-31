@@ -3,33 +3,30 @@ name: CICD
 on:
   workflow_dispatch:
 
-
 jobs:
-
   code:
-    runs-on: ubantu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: clone the code
         run: echo "Cloning The Code"
-        
+
   build:
     needs: [code]
-    runs-on: ubantu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: build using docker
         run: echo "building using docker"
+
   test:
     needs: [build]
-    runs-on: ubantu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: running test cases
         run: echo "Testing the app"
+
   deploy:
-    needs: [build,test]
-    runs-on: ubantu-latest
+    needs: [build, test]
+    runs-on: ubuntu-latest
     steps:
       - name: deploying on the machine
         run: echo "deploying the code"
-    
-
-    
